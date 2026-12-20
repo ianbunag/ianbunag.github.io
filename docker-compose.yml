@@ -21,9 +21,11 @@ services:
       - ./types:/app/types
       - ./.env:/app/.env
       - ./.eslintrc.json:/app/.eslintrc.json
+      - ./.gitignore:/app/.gitignore
       - ./.stylelintrc.json:/app/.stylelintrc.json
       - ./package.json:/app/package.json
       - ./tsconfig.json:/app/tsconfig.json
+      - ./vitest.config.ts:/app/vitest.config.ts
       - ./yarn.lock:/app/yarn.lock
       # Runtime volumes, do not include in .dockerignore
       - runtime.node_modules:/app/node_modules
