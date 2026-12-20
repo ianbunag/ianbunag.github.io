@@ -41,12 +41,6 @@ export const filters: Array<Filter> = [
     tags: ['software', 'application'],
   },
   {
-    name: 'KATA',
-    key: 'kata',
-    icon: icons.mdiCodeTags,
-    tags: ['kata'],
-  },
-  {
     name: 'CREATIVE MEDIA',
     key: 'creative-media',
     icon: icons.mdiPencilRuler,
