@@ -1,11 +1,4 @@
-FROM alpine:3.24.1
-
-RUN apk add --no-cache libc6-compat python3 make g++ git
-RUN apk add --no-cache --repository=https://dl-cdn.alpinelinux.org/alpine/v3.16/main/ \
-  nodejs=16.20.2-r0 npm
-RUN npm install -g yarn
-
-RUN addgroup -g 1000 -S node && adduser -u 1000 -S node -G node
+FROM node:16.20.1-alpine3.18
 
 WORKDIR /app
 
