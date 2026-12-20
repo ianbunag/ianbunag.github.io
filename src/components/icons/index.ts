@@ -1,4 +1,5 @@
 import anaconda from '~/components/icons/anaconda.vue'
+import antigravity from '~/components/icons/antigravity.vue'
 import claude from '~/components/icons/claude.vue'
 import cpp from '~/components/icons/cpp.vue'
 import davinciResolve from '~/components/icons/davinci-resolve.vue'
@@ -46,12 +47,16 @@ import catalyst from '~/components/icons/catalyst.vue'
 import splunk from '~/components/icons/splunk.vue'
 import agileMethodologies from '~/components/icons/agile-methodologies.vue'
 import apacheKafka from '~/components/icons/apache-kafka.vue'
+import awsAlb from '~/components/icons/aws-alb.vue'
+import awsCloudfront from '~/components/icons/aws-cloudfront.vue'
 import awsCloudwatch from '~/components/icons/aws-cloudwatch.vue'
 import awsDynamodb from '~/components/icons/aws-dynamodb.vue'
 import awsEc2 from '~/components/icons/aws-ec2.vue'
+import awsEcs from '~/components/icons/aws-ecs.vue'
 import awsLambda from '~/components/icons/aws-lambda.vue'
 import awsRds from '~/components/icons/aws-rds.vue'
 import awsS3 from '~/components/icons/aws-s3.vue'
+import awsSm from '~/components/icons/aws-sm.vue'
 import awsSns from '~/components/icons/aws-sns.vue'
 import awsSqs from '~/components/icons/aws-sqs.vue'
 import backEndDevelopment from '~/components/icons/back-end-development.vue'
@@ -69,6 +74,7 @@ import testDrivenDevelopment from '~/components/icons/test-driven-development.vu
 
 export {
   anaconda,
+  antigravity,
   claude,
   cpp,
   davinciResolve,
@@ -116,12 +122,16 @@ export {
   splunk,
   agileMethodologies,
   apacheKafka,
+  awsAlb,
+  awsCloudfront,
   awsCloudwatch,
   awsDynamodb,
   awsEc2,
+  awsEcs,
   awsLambda,
   awsRds,
   awsS3,
+  awsSm,
   awsSns,
   awsSqs,
   backEndDevelopment,

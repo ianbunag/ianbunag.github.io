@@ -287,7 +287,7 @@ export const testFrameworks = mapTechnology({
 
 export const databases = mapTechnology({
   dynamodb: {
-    display: 'Amazon DynamoDB',
+    display: 'AWS DynamoDB',
     description: 'Managed NoSQL database service.',
     icon: 'awsDynamodb',
     logoURL: 'logos/aws-dynamodb.svg',
@@ -368,6 +368,13 @@ export const aiTools = mapTechnology({
     logoURL: 'logos/gemini.svg',
     url: 'https://gemini.google.com',
   },
+  antigravity: {
+    display: 'Google Antigravity',
+    description: 'Agentic AI development platform by Google.',
+    icon: 'antigravity',
+    logoURL: 'logos/antigravity.svg',
+    url: 'https://antigravity.google',
+  },
   'github-copilot': {
     display: 'GitHub Copilot',
     description: 'AI coding assistant by GitHub.',
@@ -387,7 +394,7 @@ export const aiTools = mapTechnology({
     description: 'AI research and note-taking tool by Google.',
     icon: 'geminiNotebook',
     logoURL: 'logos/gemini-notebook.svg',
-    url: 'https://notebooklm.google',
+    url: 'https://notebook.google',
   },
   windsurf: {
     display: 'Windsurf',
@@ -504,7 +511,7 @@ export const applications = mapTechnology({
 
 export const providers = mapTechnology({
   ec2: {
-    display: 'Amazon EC2',
+    display: 'AWS EC2',
     description: 'Scalable virtual server service.',
     icon: 'awsEc2',
     logoURL: 'logos/aws-ec2.svg',
@@ -518,32 +525,60 @@ export const providers = mapTechnology({
     url: 'https://aws.amazon.com/lambda/',
   },
   s3: {
-    display: 'Amazon S3',
+    display: 'AWS S3',
     description: 'Scalable object storage service.',
     icon: 'awsS3',
     logoURL: 'logos/aws-s3.svg',
     url: 'https://aws.amazon.com/s3/',
   },
   sqs: {
-    display: 'Amazon SQS',
+    display: 'AWS SQS',
     description: 'Managed message queue service.',
     icon: 'awsSqs',
     logoURL: 'logos/aws-sqs.svg',
     url: 'https://aws.amazon.com/sqs/',
   },
   sns: {
-    display: 'Amazon SNS',
+    display: 'AWS SNS',
     description: 'Managed publish-subscribe messaging service.',
     icon: 'awsSns',
     logoURL: 'logos/aws-sns.svg',
     url: 'https://aws.amazon.com/sns/',
   },
   rds: {
-    display: 'Amazon RDS',
+    display: 'AWS RDS',
     description: 'Managed relational database service.',
     icon: 'awsRds',
     logoURL: 'logos/aws-rds.svg',
     url: 'https://aws.amazon.com/rds/',
+  },
+  ecs: {
+    display: 'AWS ECS',
+    description: 'Managed container orchestration service.',
+    icon: 'awsEcs',
+    logoURL: 'logos/aws-ecs.svg',
+    url: 'https://aws.amazon.com/ecs/',
+  },
+  cloudfront: {
+    display: 'AWS CloudFront',
+    description: 'Content delivery network service.',
+    icon: 'awsCloudfront',
+    logoURL: 'logos/aws-cloudfront.svg',
+    url: 'https://aws.amazon.com/cloudfront/',
+  },
+  alb: {
+    display: 'AWS Application Load Balancer',
+    description: 'Layer 7 HTTP/HTTPS load balancing service.',
+    icon: 'awsAlb',
+    logoURL: 'logos/aws-alb.svg',
+    url: 'https://aws.amazon.com/elasticloadbalancing/application-load-balancer/',
+  },
+  'secrets-manager': {
+    display: 'AWS Secrets Manager',
+    description: 'Managed secrets storage and rotation service.',
+    icon: 'awsSm',
+    logoURL: 'logos/aws-sm.svg',
+    url: 'https://aws.amazon.com/secrets-manager/',
   },
   cloudflare: {
     display: 'Cloudflare',
@@ -560,7 +595,7 @@ export const providers = mapTechnology({
     url: 'https://www.datadoghq.com/',
   },
   cloudwatch: {
-    display: 'Amazon CloudWatch',
+    display: 'AWS CloudWatch',
     description: 'Monitoring and observability service.',
     icon: 'awsCloudwatch',
     logoURL: 'logos/aws-cloudwatch.svg',

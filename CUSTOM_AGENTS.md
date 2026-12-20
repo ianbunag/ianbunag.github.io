@@ -60,7 +60,6 @@ Project entries are categorized across modules in [`src/config/profile/projects/
 - [`web-applications.ts`](src/config/profile/projects/web-applications.ts): Web applications and full-stack platforms
 - [`application-softwares.ts`](src/config/profile/projects/application-softwares.ts): Desktop applications and CLI tools
 - [`coursework.ts`](src/config/profile/projects/coursework.ts): Academic projects, research papers, and lab reports
-- [`kata.ts`](src/config/profile/projects/kata.ts): Coding challenges and practice repositories
 - [`creative-media.ts`](src/config/profile/projects/creative-media.ts): 3D animation, media, and graphic design
 
 #### Entry Structure
@@ -103,7 +102,7 @@ export const sampleProjects = mapReferencedProjects([
 #### Assets & Formatting:
 - **Screenshots**: Place images under [`src/assets/images/projects/<project-slug>/`](src/assets/images/projects/). Always wrap paths with `requireProgressiveImage`.
 - **Text Formatting**: Use `createUnorderedList`, `createAccessibleLink`, or `createParagraph` from [`src/lib/config/index.ts`](src/lib/config/index.ts).
-- **Category Filter Tabs**: Check [`src/lib/pages/projects.ts`](src/lib/pages/projects.ts) to verify what tags are required to match filter tabs (`web`, `application`, `software`, `kata`, `creative`, `media`, `coursework`).
+- **Category Filter Tabs**: Check [`src/lib/pages/projects.ts`](src/lib/pages/projects.ts) to verify what tags are required to match filter tabs (`web`, `application`, `software`, `creative`, `media`, `coursework`).
 
 ---
 
