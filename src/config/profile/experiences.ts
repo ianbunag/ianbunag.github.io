@@ -35,22 +35,16 @@ function mapReferencedExperiences (
 
 export const experiences = mapReferencedExperiences([
   {
-    role: 'Community Desk Assistant',
-    type: ExperienceType.INTERNSHIP,
-    association: 'sjsu',
-    period: {
-      start: createPeriod(2026, 'August'),
-    },
-    description: '',
-  },
-  {
     role: 'Master of Science in Software Engineering | GPA: 3.8',
     type: ExperienceType.STUDIES,
     association: 'sjsu',
     period: {
       start: createPeriod(2026, 'January'),
     },
-    description: createUnorderedList(['Led cross-functional graduate student teams across software, data science, and cybersecurity through complex engineering challenges to deliver high-quality technical presentations.']),
+    description: createUnorderedList([
+      'Relevant coursework: Computer Network Design, Software Security Technologies, Virtualization Technologies, Software Systems Engineering, Enterprise Software Platforms, Data Mining.',
+      'Engineered multi-cloud infrastructure for BAYJbnb using Terraform Cloud, Ansible, and AWS ECS Fargate, enforcing zero-trust security via IMDSv2 hardening, Secrets Manager runtime injection, and TruffleHog CI scanning to deliver 30-second zero-downtime deployments.',
+    ]),
   },
   {
     role: 'Senior Software Developer',
