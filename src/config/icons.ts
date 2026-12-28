@@ -54,6 +54,9 @@ import {
   mdiFilePdfBox,
   mdiLanguageC,
   mdiAnsible,
+  mdiLayersOutline,
+  mdiShieldLockOutline,
+  mdiCloudSyncOutline,
 } from '@mdi/js'
 
 import { pluggedIcons } from '~/plugins/vuetify'
@@ -132,6 +135,9 @@ export const mdi = defineIconMap({
   mdiFilePdfBox,
   mdiLanguageC,
   mdiAnsible,
+  mdiLayersOutline,
+  mdiShieldLockOutline,
+  mdiCloudSyncOutline,
 })
 
 export const custom: CustomIcons = (() => {
