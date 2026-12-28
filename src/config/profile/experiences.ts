@@ -35,7 +35,7 @@ function mapReferencedExperiences (
 
 export const experiences = mapReferencedExperiences([
   {
-    role: 'Master of Science in Software Engineering | GPA: 3.8',
+    role: 'Master of Science in Software Engineering | GPA: 3.9',
     type: ExperienceType.STUDIES,
     association: 'sjsu',
     period: {
@@ -125,7 +125,7 @@ export const experiences = mapReferencedExperiences([
     description: createUnorderedList(['Managed the corporate WordPress platform and product database while independently driving visual brand identity through the design of digital promotional banners and large-scale physical vehicle wraps.']),
   },
   {
-    role: 'Bachelor of Science in Information Technology | GPA: 2.65',
+    role: 'Bachelor of Science in Information Technology',
     type: ExperienceType.STUDIES,
     association: 'feu-tech',
     period: {
