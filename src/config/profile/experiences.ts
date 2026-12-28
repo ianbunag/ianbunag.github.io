@@ -41,10 +41,7 @@ export const experiences = mapReferencedExperiences([
     period: {
       start: createPeriod(2026, 'January'),
     },
-    description: createUnorderedList([
-      'Relevant coursework: Computer Network Design, Software Security Technologies, Virtualization Technologies, Software Systems Engineering, Enterprise Software Platforms, Data Mining.',
-      'Engineered multi-cloud infrastructure for BAYJbnb using Terraform Cloud, Ansible, and AWS ECS Fargate, enforcing zero-trust security via IMDSv2 hardening, Secrets Manager runtime injection, and TruffleHog CI scanning to deliver 30-second zero-downtime deployments.',
-    ]),
+    description: createUnorderedList(['Relevant Coursework: Software Systems Engineering, Enterprise Software Platforms, Virtualization Technologies, Computer Network Design, Software Security Technologies, Data Mining.']),
   },
   {
     role: 'Senior Software Developer',
@@ -56,9 +53,8 @@ export const experiences = mapReferencedExperiences([
       end: createPeriod(2025, 'December'),
     },
     description: createUnorderedList([
-      'Implemented secure store credit functionality in PHP, utilizing Redis for idempotency keys and PostgreSQL transactions to prevent race conditions, accelerating time-to-market by 30% through agentic AI and LLM-assisted programming.',
-      'Modernized the primary login interface with React and PHP, deploying ReCAPTCHA and multi-factor authentication (Authenticator, Email OTP) to establish secure baseline access for over 10,000 active accounts.',
-      'Refactored PostgreSQL queries across high-volume customer and order tables, reducing execution time by 75% to deliver low-latency responses and support a highly scalable backend.',
+      'Engineered a PHP store credit feature using Redis idempotency keys and PostgreSQL transactions to prevent race conditions, shipping with zero double-spend incidents.',
+      'Modernized the React and PHP authentication flow for 10,000+ accounts using feature flags and Datadog monitoring, resolving an OTP bypass with a Redis state machine and shipping TOTP and email MFA with zero rollbacks.',
     ]),
   },
   {
@@ -71,8 +67,8 @@ export const experiences = mapReferencedExperiences([
       end: createPeriod(2024, 'December'),
     },
     description: createUnorderedList([
-      'Developed a React Native mobile application for restaurant managers, integrating with enterprise-scale Java and Python web services to streamline data delivery and accelerate decision-making workflows for a global base of over 5,000 users.',
-      'Architected a robust migration tool on a distributed Docker container infrastructure using Next.js, facilitating concurrent team development to achieve a 2-month delivery and an 80% reduction in manual data migration.',
+      'Cut back-office migration time from 3 days to 30 minutes for Implementation Specialists by building an in-memory pipeline with TypeScript, Node.js, Next.js, and Docker, using OIDC authentication and PostgreSQL for safe retries and audit logs.',
+      'Shipped a React Native mobile app for 5,000+ global restaurant managers, integrating and updating Java and Python REST APIs to serve aggregated analytics.',
     ]),
   },
   {
@@ -85,8 +81,8 @@ export const experiences = mapReferencedExperiences([
       end: createPeriod(2023, 'March'),
     },
     description: createUnorderedList([
-      'Built a cloud-native restaurant inventory management platform using AWS and Terraform, optimizing automated stock tracking and streamlining supply ordering workflows for operations across an estimated 15,000+ restaurants.',
-      'Optimized end-to-end test suite efficiency using Cypress, reducing the automated testing scripts duration from 45 to 15 minutes, resulting in an estimated annual CI/CD pipeline cost savings of $10,000.',
+      'Implemented serverless GraphQL APIs and event-driven AWS workflows (Lambda, SQS, RDS, S3, Secrets Manager) in TypeScript and Terraform for an inventory platform serving 15,000+ restaurants to automate stock tracking and supply ordering.',
+      'Reduced Cypress end-to-end test runtime from 45 to 15 minutes in the CircleCI CI/CD pipeline using parallel sharding.',
     ]),
   },
   {
@@ -99,8 +95,8 @@ export const experiences = mapReferencedExperiences([
       end: createPeriod(2021, 'July'),
     },
     description: createUnorderedList([
-      'Integrated Recurly into the platform via a seamless migration using automated data synchronization and API integrations, successfully modernizing subscriptions management and eliminating billing friction for over 2000 enterprise clients.',
-      'Engineered a global trade intelligence software using Vue, Nuxt, Express, and Elasticsearch, delivering complex trade analytics and serving search queries under 300ms for enterprise users.',
+      'Migrated 2,000+ enterprise clients across 20 legacy and current plans from PHP/MySQL to Recurly in Node.js with zero billing downtime, syncing subscription state via webhooks.',
+      'Developed Express APIs and Elasticsearch queries powering global trade search in Vue and Nuxt.',
     ]),
   },
   {
@@ -112,17 +108,7 @@ export const experiences = mapReferencedExperiences([
       start: createPeriod(2018, 'September'),
       end: createPeriod(2018, 'December'),
     },
-    description: createUnorderedList(['Engineered a global trade intelligence software using Vue, Nuxt, Express, and Elasticsearch, delivering complex trade analytics and serving search queries under 300ms for enterprise users.']),
-  },
-  {
-    role: 'Graphic Designer / Web Developer Intern',
-    type: ExperienceType.INTERNSHIP,
-    association: 'keywest-internationale',
-    period: {
-      start: createPeriod(2018, 'April'),
-      end: createPeriod(2018, 'July'),
-    },
-    description: createUnorderedList(['Managed the corporate WordPress platform and product database while independently driving visual brand identity through the design of digital promotional banners and large-scale physical vehicle wraps.']),
+    description: '',
   },
   {
     role: 'Bachelor of Science in Information Technology',
@@ -132,6 +118,6 @@ export const experiences = mapReferencedExperiences([
       start: createPeriod(2014, 'July'),
       end: createPeriod(2019, 'March'),
     },
-    description: createUnorderedList(['Led the development of a custom CMS for a hybrid animation film, winning four awards including Best Thesis and Best Website.']),
+    description: '',
   },
 ])
