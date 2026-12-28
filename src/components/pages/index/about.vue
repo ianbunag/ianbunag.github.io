@@ -1,13 +1,10 @@
 <script lang = "ts">
 import { defineComponent } from '@nuxtjs/composition-api'
 
-import TechnologyIconList from '~/components/technology/icon-list.vue'
-
 import type { Skills } from '@/config/profile'
 
 export default defineComponent({
   name: 'PageRootAbout',
-  components: { TechnologyIconList },
   props: {
     skills: {
       type: Array as Prop<Skills>,
@@ -81,14 +78,6 @@ export default defineComponent({
                     {{ skill.name }}
                   </v-card-title>
                   <v-card-text>{{ skill.description }}</v-card-text>
-                  <v-spacer />
-                  <v-card-actions>
-                    <technology-icon-list
-                      :technologies="skill.technologies"
-                      justify="end"
-                      class="mb-2 mx-2"
-                    />
-                  </v-card-actions>
                 </v-card>
               </template>
             </v-hover>

@@ -24,7 +24,9 @@ export const coursework = mapReferencedProjects([
       'coursework',
     ],
     description: createUnorderedList([
-      'A decoupled full-stack, multi-cloud booking platform built for CMPE-202: Software Systems Engineering at San José State University, enabling travelers to search and reserve stays, hosts to manage listings and availability, and administrators to moderate inventory and monitor analytics. Implemented with React, Express, MySQL 8.4, Firebase Auth, Google Maps Platform, Docker, Terraform, and Ansible, it delivers role-based portals, concurrency-safe reservations, and automated deployment across AWS ECS Fargate, RDS, S3, CloudFront, and Cloudflare.',
+      'A decoupled full-stack, multi-cloud booking platform built for CMPE-202: Software Systems Engineering at San José State University, enabling travelers to search and reserve stays, hosts to manage listings and availability, and administrators to moderate inventory and monitor analytics.',
+      'Provisioned multi-AZ AWS infrastructure (auto-scaled ECS Fargate, RDS MySQL 8.4, CloudFront, and S3) with Terraform and GitHub Actions CI/CD, automating staging and production deployments in under 2 minutes.',
+      'Hardened cloud, CI pipeline, and authentication security using IMDSv2 on staging EC2, AWS Secrets Manager, TruffleHog secret scanning, and local RS256 Firebase JWT verification in Express.',
       'Built by:',
       [
         'Bryce Takaha',
@@ -71,6 +73,7 @@ export const coursework = mapReferencedProjects([
     name: 'Reflected XSS Web Crawler',
     key: 'reflected-xss-web-crawler',
     period: createPeriod(2026, 'December'),
+    featured: true,
     tags: [
       'sjsu',
       'cybersecurity',
@@ -83,7 +86,10 @@ export const coursework = mapReferencedProjects([
       'application',
       'coursework',
     ],
-    description: 'A Python command-line security scanner built for CMPE-279: Software Security Technologies at San José State University that automates same-domain crawling and cross-site scripting form probing. Using requests and BeautifulSoup for interactive cookie-backed authentication and DOM-parsed reflection detection, it crawled 35 pages, evaluated 16 form-bearing URLs, and flagged 3 vulnerable endpoints against a local Damn Vulnerable Web Application instance.',
+    description: createUnorderedList([
+      'A Python command-line web crawler and form scanner built for CMPE-279: Software Security Technologies at San José State University using requests and BeautifulSoup DOM parsing with unique probe tokens, detecting 3 reflected XSS vulnerabilities across 16 DVWA endpoints with zero false positives.',
+      'Enforced same-domain scoping, in-memory cookies with redacted logs, CSRF token preservation, and safeguards against submitting logout or password forms, verified with 30 unit tests.',
+    ]),
     images: [
       './assets/images/projects/reflected-xss-web-crawler/results.png',
       './assets/images/projects/reflected-xss-web-crawler/authentication.png',
@@ -98,7 +104,8 @@ export const coursework = mapReferencedProjects([
   {
     name: 'MIPS Virtual Machine Monitor (VMM)',
     key: 'mips-virtual-machine-monitor',
-    period: createPeriod(2026, 'December'),
+    period: createPeriod(2026, 'November'),
+    featured: true,
     tags: [
       'sjsu',
       'virtualization',
@@ -116,9 +123,8 @@ export const coursework = mapReferencedProjects([
       'coursework',
     ],
     description: createUnorderedList([
-      'A user-space virtual machine monitor (VMM) developed in C for the CMPE-283: Virtual Technologies graduate course at San José State University. Features MIPS instruction emulation, virtual register and memory state management, round-robin multi-VM scheduling, and state snapshotting and restoration with instruction hash validation.',
-      'Research by:',
-      ['John Ian Buñag'],
+      'A single-threaded user-space virtual machine monitor (VMM) developed in C for CMPE-283: Virtual Technologies at San José State University, emulating 17 MIPS instructions with round-robin multi-VM scheduling and 32-bit FNV-1 validated state snapshots.',
+      'Implemented TCP live VM migration with a poll() event loop, length-prefixed framing, exponential backoff, and local fallback, verified with 109 snapshot tests and zero Valgrind memory leaks.',
     ]),
     images: ['./assets/images/projects/mips-virtual-machine-monitor/cover.png'].map(requireProgressiveImage),
     technologies: [

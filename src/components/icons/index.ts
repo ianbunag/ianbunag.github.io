@@ -17,15 +17,12 @@ import adobePhotoshop from '~/components/icons/adobe-photoshop.vue'
 import adobePremierPro from '~/components/icons/adobe-premier-pro.vue'
 import autodeskMaya from '~/components/icons/autodesk-maya.vue'
 import awsChalice from '~/components/icons/aws-chalice.vue'
-import backEnd from '~/components/icons/back-end.vue'
 import bootstrapVue from '~/components/icons/bootstrap-vue.vue'
 import circleCI from '~/components/icons/circle-ci.vue'
 import codewars from '~/components/icons/codewars.vue'
 import cypress from '~/components/icons/cypress.vue'
-import devOps from '~/components/icons/dev-ops.vue'
 import express from '~/components/icons/express.vue'
 import fastify from '~/components/icons/fastify.vue'
-import frontEnd from '~/components/icons/front-end.vue'
 import jest from '~/components/icons/jest.vue'
 import leetcode from '~/components/icons/leetcode.vue'
 import lumen from '~/components/icons/lumen.vue'
@@ -92,15 +89,12 @@ export {
   adobePremierPro,
   autodeskMaya,
   awsChalice,
-  backEnd,
   bootstrapVue,
   circleCI,
   codewars,
   cypress,
-  devOps,
   express,
   fastify,
-  frontEnd,
   jest,
   leetcode,
   lumen,

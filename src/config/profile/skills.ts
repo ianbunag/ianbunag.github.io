@@ -1,5 +1,4 @@
 import { icons } from '~/config/icons'
-import { technologies } from '~/config/technologies'
 
 import type { Skill, Skills } from '@/config/profile'
 
@@ -7,66 +6,34 @@ type ReferencedSkill = Override<
   Skill,
   {
     icon: keyof typeof icons,
-    technologies: Array<keyof typeof technologies>,
   }
 >
 type ReferencedSkills = Array<ReferencedSkill>
 
 function mapReferencedSkills (referencedSkills: ReferencedSkills): Skills {
-  return referencedSkills.map((referencedSkill) => {
-    const mappedTechnologies = referencedSkill.technologies.map(
-      referencedTechnology => technologies[referencedTechnology],
-    )
-
-    return {
-      ...referencedSkill,
-      icon: icons[referencedSkill.icon],
-      technologies: mappedTechnologies,
-    }
-  })
+  return referencedSkills.map(referencedSkill => ({
+    ...referencedSkill,
+    icon: icons[referencedSkill.icon],
+  }))
 }
 
 export const skills = mapReferencedSkills([
   {
-    name: 'Front-End development',
-    description: 'I convert design prototypes into responsive and accessible web applications. I utilize modern frameworks and design systems to seamlessly bridge technical execution with creative visual design.',
-    icon: 'frontEnd',
-    technologies: [
-      'antigravity',
-      'react',
-      'typescript',
-      'javascript',
-    ],
+    name: 'Full-Stack Software Engineering',
+    description: 'I build scalable web applications, APIs, and distributed backend services for high-volume transaction systems. I deliver across frontend and backend stacks with automated test coverage and reliable data modeling.',
+    icon: 'mdiLayersOutline',
     order: 1,
   },
   {
-    name: 'Back-End Development',
-    description: 'I engineer scalable, secure, and modular backend services. I build robust systems across managed and serverless environments with comprehensive test coverage.',
-    icon: 'backEnd',
-    technologies: [
-      'antigravity',
-      'java',
-      'typescript',
-      'javascript',
-      'mysql',
-      'postgresql',
-    ],
+    name: 'Application Security',
+    description: 'I embed security throughout the software lifecycle, from authentication hardening to vulnerability detection. I engineer resilient auth flows with OIDC, JWT, and MFA while building automated tools to catch web flaws early.',
+    icon: 'mdiShieldLockOutline',
     order: 2,
   },
   {
-    name: 'DevOps & Infrastructure',
-    description: 'I accelerate development cycles through automated CI/CD pipelines via CircleCI. I leverage Docker for containerization and provision reliable, scalable infrastructure using Terraform.',
-    icon: 'devOps',
-    technologies: [
-      'antigravity',
-      'amazon-web-services',
-      'google-cloud',
-      'terraform',
-      'ansible',
-      'docker',
-      'github',
-      'circleci',
-    ],
+    name: 'Cloud Infrastructure & DevSecOps',
+    description: 'I provision multi-AZ AWS infrastructure using Terraform and Docker. I build fast, hardened CI/CD pipelines in GitHub Actions and CircleCI with secret scanning, secrets management, and production observability.',
+    icon: 'mdiCloudSyncOutline',
     order: 3,
   },
 ])

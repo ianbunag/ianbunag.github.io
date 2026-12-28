@@ -4,7 +4,7 @@
  */
 
 const constant =
-  'I am a secure software engineer with six years of full-stack development experience, currently completing my Master of Science in Software Engineering at San José State University. I specialize in application security, container hardening, and DevSecOps pipelines. Having built highly scalable cloud platforms and infrastructure automation tools like @ianbunag/dock, I leverage my background in automated testing and cloud-native architecture to build secure and resilient systems. I am currently seeking a Summer 2027 internship in Secure Software Engineering, Application Security, or DevSecOps.'
+  'I am a software engineer with six years of production experience building scalable systems, now pursuing an M.S. in Software Engineering (Cloud & Cybersecurity) at San José State University. I am seeking a Summer 2027 internship in Software Engineering, Application Security, or Cloud Security and DevSecOps.'
 
 function dynamic (): string {
   // const yearsOfExperience = moment()
