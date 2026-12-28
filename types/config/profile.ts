@@ -7,7 +7,6 @@ export interface Skill {
   name: string,
   description: string,
   icon: Icon,
-  technologies: Technologies,
   order: number,
 }
 
