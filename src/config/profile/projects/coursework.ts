@@ -73,6 +73,7 @@ export const coursework = mapReferencedProjects([
     name: 'Reflected XSS Web Crawler',
     key: 'reflected-xss-web-crawler',
     period: createPeriod(2026, 'December'),
+    featured: true,
     tags: [
       'sjsu',
       'cybersecurity',
@@ -104,6 +105,7 @@ export const coursework = mapReferencedProjects([
     name: 'MIPS Virtual Machine Monitor (VMM)',
     key: 'mips-virtual-machine-monitor',
     period: createPeriod(2026, 'November'),
+    featured: true,
     tags: [
       'sjsu',
       'virtualization',
